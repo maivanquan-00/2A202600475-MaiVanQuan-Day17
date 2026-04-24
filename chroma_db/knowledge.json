@@ -1,0 +1,16 @@
+[
+  {
+    "id": "async-await-explainer",
+    "text": "Async/await is syntax for writing asynchronous code that still reads like synchronous code. Use await only inside async functions.",
+    "metadata": {
+      "topic": "async-await"
+    }
+  },
+  {
+    "id": "python-vs-java",
+    "text": "Python is concise and flexible for rapid prototyping, while Java is stricter and more verbose.",
+    "metadata": {
+      "topic": "language-choice"
+    }
+  }
+]

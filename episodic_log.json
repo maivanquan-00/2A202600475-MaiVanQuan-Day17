@@ -1,0 +1,198 @@
+[
+  {
+    "session_id": "session-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "bench-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "user_id": "bench-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "bench-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "user_id": "bench-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "demo-user",
+    "summary": "Session session-3 noted: Mình hơi confused về async/await, hãy giải thích kỹ hơn",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "bench-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "user_id": "bench-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "bench-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "user_id": "bench-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "demo-user",
+    "summary": "Session session-3 noted: Mình hơi confused về async/await, hãy giải thích kỹ hơn",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "bench-3",
+    "summary": "Session session-3 noted: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "user_id": "bench-7",
+    "summary": "Session session-7 noted: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "demo-user",
+    "summary": "Session session-3 noted: Mình hơi confused về async/await, hãy giải thích kỹ hơn",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "bench-3",
+    "summary": "Phiên session-3 ghi nhận: Lần trước mình bị rối ở async/await.",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-7",
+    "user_id": "bench-7",
+    "summary": "Phiên session-7 ghi nhận: Phiên trước mình debug Docker service name.",
+    "confusion_points": [],
+    "outcome": "Mình sẽ trả lời dựa trên ngữ cảnh gần nhất và nhớ các chi tiết quan trọng cho các lượt sau.",
+    "importance": 1
+  },
+  {
+    "session_id": "session-3",
+    "user_id": "demo-user",
+    "summary": "Phiên session-3 ghi nhận: Mình hơi confused về async/await, hãy giải thích kỹ hơn",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  }
+]

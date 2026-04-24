@@ -1,0 +1,12 @@
+[
+  {
+    "session_id": "session-3",
+    "user_id": "demo-user",
+    "summary": "Phiên session-3 ghi nhận: Mình hơi confused về async/await, hãy giải thích kỹ hơn",
+    "confusion_points": [
+      "async/await"
+    ],
+    "outcome": "Mình sẽ giải thích async/await theo cách dễ theo dõi hơn: async đánh dấu hàm bất đồng bộ, còn await tạm dừng luồng hiện tại để chờ kết quả. Nếu bạn từng bị rối ở chỗ này, mình sẽ đi chậm hơn từng bước.",
+    "importance": 1
+  }
+]
